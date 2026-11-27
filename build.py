@@ -52,7 +52,6 @@ def rail(pos, current=None):
 FOOT = f"""<footer><div class="wrap">
   <span>© 2026 Chijioke Okeke</span>
   <nav aria-label="Footer">
-    <a href="mailto:{EMAIL}">{EMAIL}</a>
     <a href="{LINKEDIN}">LinkedIn</a>
     <a href="privacy.html">Privacy policy</a>
   </nav>
