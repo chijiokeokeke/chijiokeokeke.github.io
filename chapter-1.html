@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 1: Hardware, then software — Chijioke Okeke</title>
+<meta name="description" content="Hardware, then software (2009–2014). I started where the code meets the circuit: Assembly, Embedded C and Visual Basic .NET, writing software that switched relays, read sensors and talked over SMS.">
+<meta name="author" content="Chijioke Okeke">
+<meta property="og:title" content="Chapter 1: Hardware, then software — Chijioke Okeke">
+<meta property="og:description" content="Hardware, then software (2009–2014). I started where the code meets the circuit: Assembly, Embedded C and Visual Basic .NET, writing software that switched relays, read sensors and talked over SMS.">
+<meta name="theme-color" content="#15161C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="ch1">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="rail" aria-label="Site"><div class="wrap">
+  <a class="me" href="index.html">Chijioke Okeke</a>
+  <ol aria-label="Story progress"><li class="done"><a href="index.html"><span class="sr">Prologue</span></a></li><li class="here"><a href="chapter-1.html" aria-current="page"><span class="sr">Chapter 1</span></a></li><li class=""><a href="chapter-2.html"><span class="sr">Chapter 2</span></a></li><li class=""><a href="chapter-3.html"><span class="sr">Chapter 3</span></a></li><li class=""><a href="chapter-4.html"><span class="sr">Chapter 4</span></a></li></ol>
+  <div class="links"><a href="contact.html">Contact</a></div>
+</div></nav>
+<main id="main">
+<header class="chapter-open"><div class="wrap chapter-grid">
+  <div>
+    <p class="tag">Chapter 1 &nbsp;v1 hello-hardware &nbsp;2009–2014</p>
+    <h1>Hardware, then software</h1>
+    <p class="intro">I started where the code meets the circuit: Assembly, Embedded C and Visual Basic .NET, writing software that switched relays, read sensors and talked over SMS.</p>
+  </div>
+  <figure class="arch-fig"><svg class="arch" viewBox="0 0 430 230" role="img" aria-label="Sensors feed a microcontroller that drives relays; a GSM modem and a desktop control app connect it to people over SMS"><rect x="5" y="20" width="120" height="52" rx="6"/><text x="17" y="42">Sensors</text><text class="sub" x="17" y="58">voltage, temp</text><rect class="key" x="155" y="20" width="120" height="52" rx="6"/><text x="167" y="42">Microcontroller</text><text class="sub" x="167" y="58">Embedded C, ASM</text><rect x="305" y="20" width="120" height="52" rx="6"/><text x="317" y="42">Relays</text><text class="sub" x="317" y="58">actuators</text><rect x="5" y="150" width="120" height="52" rx="6"/><text x="17" y="172">Control app</text><text class="sub" x="17" y="188">VB.NET</text><rect x="155" y="150" width="120" height="52" rx="6"/><text x="167" y="172">GSM modem</text><text class="sub" x="167" y="188">AT commands</text><rect x="305" y="150" width="120" height="52" rx="6"/><text x="317" y="172">Phone</text><text class="sub" x="317" y="188">SMS</text><path d="M125 46 H155"/><path d="M275 46 H305"/><path d="M215 72 V150"/><path d="M275 176 H305"/><path d="M125 176 H155"/><path d="M65 150 V110 H215"/></svg><figcaption class="arch-cap">The shape of most systems in this chapter</figcaption></figure>
+</div></header>
+<section class="story"><div class="wrap">
+  <div class="prose"><p>In my early programming days, every project had a physical result. A light switched on, a reading came back, a message arrived on a phone.</p><p>That habit stuck. I still judge software by whether it works in the real world, not just in the demo. By the end of this chapter I was building the business systems that companies run their back offices on.</p></div>
+  <p class="kicker">Build log</p>
+  <ol class="commits">
+<li class="commit"><p class="meta"><span class="h">14e63ea</span>2009</p><h3>Industrial home automation over Ethernet</h3><p>Full control and monitoring of a building through Ethernet and the AT-command protocol.</p><ul class="chips"><li>VB.NET</li><li>Assembly</li><li>AT commands</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">a2b8920</span>2009</p><h3>Smart voltage monitoring and control</h3><p>A computerised system that watches supply voltage and acts on it automatically.</p><ul class="chips"><li>VB.NET</li><li>Assembly</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">7fbbb6b</span>2009</p><h3>Oil well log software</h3><p>Tracks daily maintenance operations on oil wells, replacing paper logs.</p><ul class="chips"><li>VB.NET</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">ad5acc2</span>2010</p><h3>Prototype SMS banking system</h3><p>An embedded prototype that let users carry out banking transactions by text message.</p><ul class="chips"><li>Embedded C</li><li>GSM</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">0fb56bf</span>Apr 2010</p><h3>SMS banking application</h3><p>Turned the prototype into an application for carrying out banking transactions over SMS.</p><ul class="chips"><li>.NET</li><li>SMS gateway</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">7bc36f9</span>2013</p><h3>Invoicing, expense, vendor and document management</h3><p>Architected and developed a suite of back-office systems for business customers.</p><ul class="chips"><li>.NET</li><li>SQL</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">4a92d06</span>Feb 2014</p><h3>SMS report process control system</h3><p>Monitors temperature and instrument status at a remote field site and sends reports to a central application.</p><ul class="chips"><li>Embedded C</li><li>SMS</li></ul></li>
+<li class="commit"><p class="meta"><span class="h">307d098</span>Mar 2014</p><h3>Voice recognition control system</h3><p>A voice-enabled control system spanning firmware and desktop software.</p><ul class="chips"><li>Embedded C</li><li>.NET</li></ul></li>
+</ol>
+  <a class="prev" href="index.html">Back to the prologue</a>
+</div></section>
+<a class="next" href="chapter-2.html" style="--to:var(--c2)"><div class="wrap"><div><small>Next: chapter 2, 2014–2017</small><strong>Building for networks</strong></div><span class="go">Continue reading</span></div></a>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Chijioke Okeke</span>
+  <nav aria-label="Footer">
+    <a href="mailto:cokeke01@gmail.com">cokeke01@gmail.com</a>
+    <a href="https://www.linkedin.com/in/c-okeke">LinkedIn</a>
+    <a href="privacy.html">Privacy policy</a>
+  </nav>
+</div></footer>
+</body>
+</html>
